@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/ui/charts/ChartThemeUtil.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/ui/charts/WaterChart.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/GlobalRefresh.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/model/User.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate_project/DashboardPanel.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate_project/WorkoutPanel.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate_project/ForgetPassword.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate_project/FitMate_HomePage.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate_project/TrackingPanel.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/ui/components/CircularProgressBar.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate_project/ProgressPanel.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/dao/LoginDAO.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/model/MealOption.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate_project/LoginPage.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate_project/HomePage.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/dao/MealSelectionDAO.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/model/DailyData.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/dao/ForgotPasswordDAO.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/dao/UserDAO.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/database/DBInitializer.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/dao/DailyTracking.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/ui/charts/MacroChart.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate_project/RegistrationPage.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/ui/charts/WorkoutChart.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/usersession/UserSession.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/service/TrackingService.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/service/MacroCalculator.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/dao/DailyTrackingDAO.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate_project/EditProfile.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate_project/InfoFrame.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate_project/FitMate_Dashboard.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate_project/ProfilePanel.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate_project/MealsPanel.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/util/EmailUtil.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/database/DBConnection.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/model/Meal.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/util/NumberUtils.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/service/MealService.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/util/CalorieCalculator.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/util/GlobalRefresh.java</file>
+            <file>file:/D:/Netbeans%20IDE/FitMate_Project/src/fitmate/database/SQLiteTest.java</file>
+        </group>
+    </open-files>
+</project-private>
